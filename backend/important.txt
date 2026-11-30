@@ -1,0 +1,23 @@
+status code
+
+200 = ok
+201 = created
+400 = bad request
+401 = unauthorized
+403 = forbidden
+404 = not found
+500 = internal server error
+
+
+POST====created Data
+
+GET====show Data
+
+PUT====ful data update
+
+patch====persially updated data 
+
+DELETE====delete data
+
+
+CRUD operation
